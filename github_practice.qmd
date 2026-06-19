@@ -1,0 +1,13 @@
+---
+title: "Github Practice"
+author: "Brant Stewart"
+format: html
+---
+
+# GitHub Practice
+
+This file was created for the DATA-R 155 GitHub Guided Activity.
+
+## About
+
+I successfully connected GitHub, Git, and RStudio and created a project repository.
